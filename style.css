@@ -1,0 +1,31 @@
+
+:root{
+  --bg:#fff;
+  --accent:#2b8cbe;
+  --found:#8cc152;
+  --text:#222;
+}
+*{box-sizing:border-box}
+body{font-family:system-ui,Arial,sans-serif;margin:0;background:var(--bg);color:var(--text);padding:12px}
+header{text-align:center;padding:8px 0}
+h1{margin:6px 0;font-size:1.4rem}
+#game{display:flex;flex-direction:column;gap:12px;align-items:center;max-width:900px;margin:0 auto}
+#board{display:grid;touch-action:none;-webkit-user-select:none;user-select:none}
+.cell{width:36px;height:36px;display:flex;align-items:center;justify-content:center;border:1px solid #eee;font-weight:700;font-size:16px;background:linear-gradient(#fff,#f7f7f7)}
+.cell.selected{background:var(--accent);color:#fff}
+.cell.found{background:var(--found);color:#fff}
+#wordlist{margin-top:8px;width:100%;max-width:480px}
+#wordlist h2{margin:0 0 6px 0}
+#words{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:6px}
+#words li{padding:6px 8px;border-radius:6px;background:#f1f1f1}
+#words li.found{background:var(--found);color:#fff;text-decoration:line-through}
+#controls{display:flex;gap:12px;align-items:center;justify-content:center;margin-top:8px;flex-wrap:wrap}
+button{padding:8px 12px;border-radius:8px;border:0;background:var(--accent);color:#fff;font-weight:700}
+#status{min-width:200px;text-align:center}
+footer{text-align:center;margin-top:12px;color:#666;font-size:14px}
+
+/* Responsive */
+@media(min-width:700px){
+  #game{flex-direction:row;align-items:flex-start;justify-content:center}
+  #board{margin-right:18px}
+}
